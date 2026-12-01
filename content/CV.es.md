@@ -6,6 +6,10 @@ Persona responsable, asertiva y perseverante, manteniendo servicios online a dí
 
 ## Experiencia profesional
 
+### Mantención de sistemas Linux
+#### OdooCoop Spa. 2026/10 - Presente
+- Mantengo múltiples servidores, revisando que estén funcionales, seguros y actualizados.
+
 ### Migración y desinfección web de servicios
 #### Tsonami. 2026/08 - 2026/10
 - El equipo migró 10 páginas webs y múltiples correos para la organización.

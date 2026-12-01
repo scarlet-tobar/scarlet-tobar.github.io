@@ -5,6 +5,10 @@ A responsible, asertive and persistent person, currently running public fedivers
 
 ## Professional experience
 
+### Linux systems maintenance
+#### OdooCoop Spa. 2026/10 - Present
+- I maintain multiple machines, making sure they are safe, working and updated.
+
 ### Web migration and desinfection
 #### Tsonami. 2026/08 - 2026/10
 - Team migrated 10 webpages and multiple emails for the organization.
