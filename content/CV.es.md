@@ -12,7 +12,7 @@ Persona responsable, asertiva y perseverante, manteniendo servicios online a dí
 
 ### Migración y desinfección web de servicios
 #### Tsonami. 2026/08 - 2026/10
-- El equipo migró 10 páginas webs y múltiples correos para la organización.
+- El equipo migró 10 páginas web y múltiples correos para la organización.
 - Me encargué de la administración de sistemas del host nuevo, correcciones de problemas y la migración de correo.
 
 ### Docente de Lenguajes de Programación
@@ -46,7 +46,7 @@ Persona responsable, asertiva y perseverante, manteniendo servicios online a dí
 
 ### Ayudante de Cátedra
 #### Universidad Católica del Norte, Coquimbo, Chile. 2021/08 - 2023/07
-- Realizé de Ayudantías para los alumnos de Lenguajes de Programación que ayudaron a los alumnos y apoyé al profesor de la asignatura.
+- Realicé de Ayudantías para los alumnos de Lenguajes de Programación que ayudaron a los alumnos y apoyé al profesor de la asignatura.
 - El curso cubre los elementos de un lenguaje de programación, Scheme e intérpretes con la ayuda de PLAI.
 
 ## Formación
