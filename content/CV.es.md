@@ -1,4 +1,4 @@
-# Scarlet Tobar Nuñez
+# Scarlet Tobar Núñez
 📧: [me@scarlet-tobar.work](mailto:me@scarlet-tobar.work) • 🔗: [scarlet-tobar.work/es/](https://scarlet-tobar.work/es/)
 
 ## Ingeniera Civil en Computación e Informática de la Universidad Católica del Norte
