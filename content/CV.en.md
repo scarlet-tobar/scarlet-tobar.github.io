@@ -1,5 +1,5 @@
 # Scarlet Tobar Núñez
-📧: me@scarlet-tobar.work • 🔗: [scarlet-tobar.work/en/](https://scarlet-tobar.work/en)
+📧: [me@scarlet-tobar.work](mailto:me@scarlet-tobar.work) • 🔗: [scarlet-tobar.work/en/](https://scarlet-tobar.work/en)
 ## Computer Engineer - Universidad Católica del Norte
 A responsible, asertive and persistent person, currently running public fediverse services. I have experience with GNU/Linux system administration, Fediverse, Python, Java, JavaScript, Office, Power BI, database connections, Git, LATEX and Scheme.
 
