@@ -2,16 +2,16 @@
 📧: [me@scarlet-tobar.work](mailto:me@scarlet-tobar.work) • 🔗: [scarlet-tobar.work/es/](https://scarlet-tobar.work/es/)
 
 ## Ingeniera Civil en Computación e Informática de la Universidad Católica del Norte
-Persona responsable, asertiva y perseverante, manteniendo servicios online a día de hoy. Experiencia con administración GNU/Linux, Fediverso, Python, JavaScript, Java, Office, Power BI, conexiones a bases de datos, Git, LATEX y Scheme. Además, Instaladora de gas Clase 3 certificada.
+Persona responsable, asertiva y perseverante, manteniendo servicios online a día de hoy, junto con roles freelance y de docencia. Experiencia con administración GNU/Linux, Fediverso, Python, JavaScript, Java, Office, Power BI, conexiones a bases de datos, Git, LATEX y Scheme. Además, Instaladora de gas Clase 3 certificada.
 
 ## Experiencia profesional
 
-### Mantención de sistemas Linux
-#### OdooCoop Spa. 2026/10 - Presente
+### Mantención de sistemas Linux 
+#### OdooCoop Spa. (freelance) 2026/10 - Presente
 - Mantengo múltiples servidores, revisando que estén funcionales, seguros y actualizados.
 
-### Migración y desinfección web de servicios
-#### Tsonami. 2026/08 - 2026/10
+### Migración y desinfección web de servicios 
+#### Tsonami. (freelance) 2026/08 - 2026/10
 - El equipo migró 10 páginas web y múltiples correos para la organización.
 - Me encargué de la administración de sistemas del host nuevo, correcciones de problemas y la migración de correo.
 

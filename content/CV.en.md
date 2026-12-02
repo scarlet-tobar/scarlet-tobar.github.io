@@ -1,16 +1,16 @@
 # Scarlet Tobar Núñez
 📧: [me@scarlet-tobar.work](mailto:me@scarlet-tobar.work) • 🔗: [scarlet-tobar.work/en/](https://scarlet-tobar.work/en)
 ## Computer Engineer - Universidad Católica del Norte
-A responsible, asertive and persistent person, currently running public fediverse services. I have experience with GNU/Linux system administration, Fediverse, Python, Java, JavaScript, Office, Power BI, database connections, Git, LATEX and Scheme.
+A responsible, asertive and persistent person, currently running public fediverse services, while having freelance work and education jobs. I have experience with GNU/Linux system administration, Fediverse, Python, Java, JavaScript, Office, Power BI, database connections, Git, LATEX and Scheme.
 
 ## Professional experience
 
 ### Linux systems maintenance
-#### OdooCoop Spa. 2026/10 - Present
+#### OdooCoop Spa. (freelance) 2026/10 - Present
 - I maintain multiple machines, making sure they are safe, working and updated.
 
 ### Web migration and desinfection
-#### Tsonami. 2026/08 - 2026/10
+#### Tsonami. (freelance) 2026/08 - 2026/10
 - Team migrated 10 webpages and multiple emails for the organization.
 - I administrated the systems of the new host, corrected errors and migrated emails.
 
